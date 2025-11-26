@@ -26,16 +26,12 @@ V1/V2 = e [ -a (L1+L2 ) ]
 **Tabulation:**
 
 ### Propagation Loss
+![WhatsApp Image 2025-11-26 at 16 23 51_d0b3ff28](https://github.com/user-attachments/assets/9ef9bd0c-59a8-44c4-9118-4396b6f95a6f)
 
-| Fiber Length | Input Amplitude (V) | Output Amplitude (V) |
-|--------------|---------------------|------------------------|
-|              |                     |                        |
 
 ### Bending Loss
+![WhatsApp Image 2025-11-26 at 16 28 47_03aa6c10](https://github.com/user-attachments/assets/6ed23503-d14a-4994-8cc4-34a7e316425a)
 
-| Bending Diameter | Input Amplitude (V) | Output Amplitude (V) |
-|------------------|---------------------|------------------------|
-|                  |                     |                        |
 
 **Result:**  
 Attenuation and bending loss characteristics verified.
